@@ -1,0 +1,185 @@
+/* mes couleurs : bleu Majorelle #2d3fb0, encre #14182e, safran #f2b134, menthe #1f7a5c, blanc #fbfbf8 */
+
+* { box-sizing: border-box; }
+body { margin: 0; font-family: "Outfit", "Segoe UI", Arial, sans-serif; font-size: 17px; line-height: 1.6;
+       color: #14182e; background: #fbfbf8; overflow-x: hidden; }
+a { color: #2d3fb0; }
+img { max-width: 100%; }
+h1, h2, h3 { line-height: 1.2; }
+h2 { font-size: 2rem; font-weight: 600; margin: 56px 0 18px; }
+h3 { font-size: 1.25rem; font-weight: 600; margin: 24px 0 8px; }
+a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-visible {
+    outline: 3px solid #f2b134; outline-offset: 2px;
+}
+
+/* En-tête */
+header { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px 30px;
+         padding: 14px 40px; background: #fff; border-bottom: 1px solid #e3e5ef; }
+.logo { display: flex; align-items: center; gap: 12px; text-decoration: none; color: #14182e; }
+.logo strong { display: block; font-size: 1.45rem; font-weight: 700; color: #2d3fb0; }
+.logo small { display: block; color: #6b6f85; font-size: 0.85rem; }
+.menu { display: flex; flex-wrap: wrap; align-items: center; gap: 4px; }
+.menu a { padding: 8px 12px; color: #14182e; text-decoration: none; border-bottom: 3px solid transparent; }
+.menu a:hover { color: #2d3fb0; }
+.menu a.actif { color: #2d3fb0; border-bottom-color: #f2b134; font-weight: 600; }
+.menu .compte { display: flex; align-items: center; gap: 4px; margin-left: 14px; padding-left: 14px; border-left: 1px solid #e3e5ef; }
+.menu .compte .bouton { padding: 8px 16px; border-bottom: none; }
+.menu form { margin: 0; }
+button.lien { background: none; color: #6b6f85; padding: 8px 12px; }
+button.lien:hover { background: none; color: #2d3fb0; }
+
+main { max-width: 1140px; margin: 0 auto; padding: 0 24px 60px; }
+.aide { color: #6b6f85; font-size: 0.95rem; }
+.retour { margin: 24px 0 14px; }
+
+/* Accueil : la grande photo prend toute la largeur */
+.accueil { position: relative; width: 100vw; margin-left: calc(50% - 50vw); }
+.accueil img { display: block; width: 100%; height: 560px; object-fit: cover; filter: brightness(0.62); }
+.accueil .texte { position: absolute; left: 0; right: 0; bottom: 70px; max-width: 1140px; margin: 0 auto; padding: 0 24px; color: #fff; }
+.accueil h2 { max-width: 640px; margin: 0 0 14px; font-size: 3.2rem; font-weight: 700; }
+.accueil p { max-width: 560px; margin: 0 0 24px; font-size: 1.15rem; }
+.accueil .bonjour { margin: 0 0 8px; color: #f2b134; font-weight: 500; }
+.accueil .recherche { max-width: 620px; padding: 6px; background: #fff; border-radius: 40px; }
+.accueil .recherche input { border: none; border-radius: 40px; padding-left: 18px; }
+.accueil .recherche button { border-radius: 40px; }
+
+.atouts { list-style: none; padding: 0; margin: 40px 0 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 30px; }
+.atouts li { padding-left: 16px; border-left: 3px solid #2d3fb0; color: #6b6f85; }
+.atouts strong { display: block; color: #14182e; font-size: 1.1rem; }
+
+.titre-section { display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: 10px; }
+.titre-section a { font-weight: 500; }
+
+/* Cartes des voyages */
+.cartes { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 28px; }
+.carte { display: flex; flex-direction: column; background: #fff; border: 1px solid #e3e5ef; border-radius: 12px; overflow: hidden; }
+.carte:hover { border-color: #2d3fb0; }
+.carte-image img { display: block; width: 100%; height: 210px; object-fit: cover; }
+.carte .contenu { display: flex; flex-direction: column; flex: 1; padding: 16px 18px 18px; }
+.carte .lieu { margin: 0; color: #1f7a5c; font-weight: 600; font-size: 0.9rem; }
+.carte h3 { margin: 4px 0 8px; }
+.carte h3 a { color: #14182e; text-decoration: none; }
+.carte h3 a:hover { color: #2d3fb0; }
+.carte .infos { margin: 0 0 16px; color: #6b6f85; }
+.carte .bas { display: flex; justify-content: space-between; align-items: center; margin: auto 0 0; }
+.prix { font-size: 1.2rem; color: #2d3fb0; }
+.places { font-size: 0.9rem; color: #1f7a5c; }
+.places.peu { color: #c0392b; font-weight: 600; }
+
+/* Destinations en forme d'arche */
+.destinations { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(130px, 1fr)); gap: 22px; }
+.destinations a { display: block; text-align: center; text-decoration: none; color: #14182e; }
+.destinations img { display: block; width: 100%; height: 210px; object-fit: cover; border-radius: 200px 200px 10px 10px; }
+.destinations strong { display: block; margin-top: 10px; font-size: 1.1rem; }
+.destinations small { color: #6b6f85; }
+.destinations a:hover strong { color: #2d3fb0; }
+
+/* Fiche d'un voyage */
+.entete-voyage img { display: block; width: 100%; height: 420px; object-fit: cover; border-radius: 14px; }
+.titre-entete { margin: 20px 0 10px; }
+.titre-entete h2 { margin: 6px 0 0; font-size: 2.4rem; }
+.etiquette { display: inline-block; padding: 2px 12px; border-radius: 20px; background: #e6f2ed; color: #1f7a5c; font-weight: 600; font-size: 0.9rem; }
+.colonnes { display: grid; grid-template-columns: 1fr 380px; gap: 40px; align-items: start; }
+.description { font-size: 1.1rem; max-width: 65ch; }
+.boite { background: #fff; border: 1px solid #e3e5ef; border-radius: 12px; padding: 20px 24px; margin-bottom: 24px; }
+.boite h2:first-child, .boite h3:first-child { margin-top: 0; }
+.boite.reservation { border-top: 5px solid #2d3fb0; }
+.boite.etroite { max-width: 480px; margin: 40px auto 0; }
+.boite.etroite h2 { margin-top: 0; }
+.boite .formulaire { max-width: none; }
+.prix-grand { margin: 0; font-size: 1.9rem; font-weight: 700; color: #2d3fb0; }
+.prix-grand small { font-size: 0.95rem; font-weight: 400; color: #6b6f85; }
+.fiche { display: grid; grid-template-columns: 120px 1fr; gap: 10px 12px; }
+.fiche dt { color: #6b6f85; }
+.fiche dd { margin: 0; font-weight: 500; }
+
+/* À propos */
+.presentation { display: grid; grid-template-columns: 1fr 340px; gap: 50px; align-items: center; }
+.presentation p { max-width: 62ch; }
+.arche { display: block; width: 100%; height: 440px; object-fit: cover; border-radius: 200px 200px 12px 12px; margin-top: 40px; }
+.etapes { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 20px; padding: 0; list-style-position: inside; }
+.etapes li { background: #fff; border: 1px solid #e3e5ef; border-radius: 12px; padding: 18px 20px; }
+.etapes li::marker { color: #f2b134; font-weight: 700; font-size: 1.3rem; }
+.etapes strong { display: block; }
+
+/* Mon compte */
+.grille-compte { display: grid; grid-template-columns: 340px 1fr; gap: 24px; align-items: start; margin-top: 24px; }
+.badge { display: inline-block; padding: 1px 10px; border-radius: 20px; font-size: 0.85rem; background: #eef1fb; color: #2d3fb0; }
+.badge.admin { background: #fdf0d2; color: #8a5a00; }
+
+/* Tableaux */
+.defile { overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; margin-bottom: 20px; background: #fff; }
+table.petit { max-width: 440px; }
+th, td { padding: 10px 12px; text-align: left; border-bottom: 1px solid #e3e5ef; }
+thead { background: #eef1fb; }
+th { font-weight: 600; }
+.vignette { display: block; width: 76px; height: 48px; object-fit: cover; border-radius: 6px; }
+.apercu { display: block; max-width: 280px; border-radius: 10px; margin: 10px 0; }
+td form { margin: 0; }
+
+/* Formulaires */
+.formulaire { max-width: 560px; }
+fieldset { border: none; padding: 0; margin: 0; }
+.formulaire label { display: block; margin-top: 16px; font-weight: 500; }
+.formulaire input, .formulaire select, .formulaire textarea { width: 100%; }
+input, select, textarea { padding: 11px 12px; font: inherit; color: #14182e; border: 1px solid #c9cde0; border-radius: 8px; background: #fff; }
+input:focus, select:focus, textarea:focus { border-color: #2d3fb0; }
+.formulaire label.case { display: flex; align-items: center; gap: 8px; font-weight: 400; }
+.formulaire label.case input { width: auto; }
+.recherche { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 20px; }
+.recherche input { flex: 1; min-width: 200px; }
+button, .bouton { display: inline-block; padding: 11px 22px; font: inherit; font-weight: 600; color: #14182e; background: #f2b134;
+                  border: none; border-radius: 8px; text-decoration: none; cursor: pointer; }
+button:hover, .bouton:hover { background: #e09a14; }
+button:disabled { background: #d9dbe5; color: #6b6f85; cursor: not-allowed; }
+.formulaire button { margin-top: 20px; }
+.petit-bouton { padding: 6px 12px; font-size: 0.9rem; }
+button.danger { background: #c0392b; color: #fff; }
+button.danger:hover { background: #962d22; }
+.lien-danger { color: #c0392b; }
+.actions { display: flex; flex-wrap: wrap; gap: 16px; align-items: center; }
+.erreur { color: #c0392b; font-size: 0.9rem; margin: 4px 0 0; }
+
+/* Messages */
+.alerte { padding: 12px 16px; border-radius: 8px; margin: 20px 0; }
+.alerte p { margin: 0 0 6px; }
+.succes { background: #e6f2ed; color: #14532d; border: 1px solid #a7d3c0; }
+.echec { background: #fbe4e2; color: #8c1d17; border: 1px solid #eba9a4; }
+
+/* Pagination */
+.pagination { display: flex; flex-wrap: wrap; gap: 6px; justify-content: center; margin: 30px 0; }
+.pagination a, .pagination span { padding: 6px 13px; border: 1px solid #c9cde0; border-radius: 8px; text-decoration: none; background: #fff; }
+.pagination .actif { background: #2d3fb0; color: #fff; border-color: #2d3fb0; }
+
+/* Pied de page */
+.pied { background: #14182e; color: #b9bdd4; padding: 40px 24px 18px; }
+.colonnes-pied { max-width: 1140px; margin: 0 auto; display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 24px; }
+.pied strong { color: #fff; }
+.pied p { margin: 6px 0 0; }
+.pied ul { list-style: none; padding: 0; margin: 6px 0 0; }
+.pied a { color: #fff; text-decoration: none; }
+.pied a:hover { color: #f2b134; }
+.copyright { text-align: center; font-size: 0.9rem; margin: 30px 0 0; }
+
+/* Petits écrans */
+@media (max-width: 860px) {
+    header { padding: 12px 18px; }
+    .menu .compte { margin-left: 0; padding-left: 0; border-left: none; }
+    .colonnes, .grille-compte, .presentation { grid-template-columns: 1fr; }
+    .accueil img { height: 520px; }
+    .accueil .texte { bottom: 30px; }
+    .accueil h2 { font-size: 2.1rem; }
+    .accueil .recherche { border-radius: 14px; }
+    .accueil .recherche button { width: 100%; }
+    .entete-voyage img { height: 260px; }
+    .arche { height: 360px; margin-top: 0; }
+    h2 { font-size: 1.6rem; }
+}
+
+
+/*Pour le background*/
+.background {color:#808080 }
+
+
+/*les images de */
